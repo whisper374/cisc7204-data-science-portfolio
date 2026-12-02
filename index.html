@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Zhou Zhifan | Data Science Portfolio</title>
+  <meta name="description" content="CISC7204 data science portfolio by Zhou Zhifan, including the Macao Pulse tourism recovery project.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="nav">
+    <a class="brand" href="#top">ZHOU ZHIFAN <span>/ DATA SCIENCE</span></a>
+    <nav>
+      <a href="#project">Project</a>
+      <a href="#evidence">Evidence</a>
+      <a href="#courses">Coursework</a>
+      <a href="#reflection">Reflection</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">CISC7204 · 2026/27 SEMESTER 1</p>
+        <h1>Turning public data into a clear story about recovery.</h1>
+        <p class="lede">I am Zhou Zhifan, a data science student at the University of Macau. This portfolio brings together my coursework and the Macao Pulse semester project.</p>
+        <div class="actions">
+          <a class="button primary" href="reports/cisc7204-Class_L-Team_04-FinalReport.pdf">Read final report</a>
+          <a class="button" href="reports/cisc7204-Class_L-Team_04-FinalPPT.pptx">Open presentation</a>
+        </div>
+      </div>
+      <figure class="hero-image">
+        <img src="assets/group_photo.jpg" alt="Macao Pulse team">
+        <figcaption>Macao Pulse · Class L · Team 04</figcaption>
+      </figure>
+    </section>
+
+    <section id="project" class="section">
+      <div class="section-heading">
+        <p class="eyebrow">FEATURED PROJECT</p>
+        <h2>Recovery at Different Speeds</h2>
+        <p>Visitor demand, hotel occupancy and nominal retail spending in Macao, 2019-2026.</p>
+      </div>
+      <div class="metrics">
+        <article><strong>98.8</strong><span>Visitor arrivals</span><p>2026 Q2 index, 2019 average = 100</p></article>
+        <article><strong>97.6</strong><span>Hotel occupancy</span><p>88.6% room occupancy in 2026 Q2</p></article>
+        <article><strong>93.1</strong><span>Retail sales</span><p>MOP 17,964 million in 2026 Q2</p></article>
+      </div>
+      <p class="finding">Macao is close to its 2019 level in aggregate, but source markets, hotel classes and retail categories recovered unevenly. The project compares 30 quarters and uses a transparent 2019 index to separate the aggregate result from the structure underneath it.</p>
+    </section>
+
+    <section id="evidence" class="section">
+      <div class="section-heading">
+        <p class="eyebrow">VISUAL EVIDENCE</p>
+        <h2>Four views of the same question</h2>
+      </div>
+      <div class="gallery">
+        <figure>
+          <img src="assets/figure_1_recovery.png" alt="Three recovery curves">
+          <figcaption>Cross-sector recovery paths</figcaption>
+        </figure>
+        <figure>
+          <img src="assets/figure_2_visitor_markets.png" alt="Visitor recovery by source market">
+          <figcaption>Source-market differences</figcaption>
+        </figure>
+        <figure>
+          <img src="assets/figure_3_hotel_classes.png" alt="Hotel occupancy by star rating">
+          <figcaption>Hotel-class differences</figcaption>
+        </figure>
+        <figure>
+          <img src="assets/figure_4_retail_categories.png" alt="Retail recovery by category">
+          <figcaption>Retail-category differences</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section id="courses" class="section two-column">
+      <div>
+        <p class="eyebrow">COURSEWORK</p>
+        <h2>Assignment 01</h2>
+        <p>Applied data preparation, exploratory analysis, model development and evaluation across weather, cars, police and housing datasets.</p>
+        <div class="link-list">
+          <a href="https://github.com/whisper374/CISC-7204-excercise02-practice02">Public repository</a>
+          <a href="notebooks/Macao_Pulse.ipynb">Project notebook</a>
+        </div>
+      </div>
+      <div>
+        <p class="eyebrow">COURSEWORK</p>
+        <h2>Assignment 02</h2>
+        <p>Built Plotly, Dash and geospatial visualizations and a joint project proposal, with screenshots documenting the full workflow.</p>
+        <div class="link-list">
+          <a href="https://github.com/whisper374/CISC-7204-excercise02-practice02">Public repository</a>
+          <a href="data/processed/quarterly_panel.csv">Processed project data</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="reflection" class="section reflection">
+      <p class="eyebrow">REFLECTION</p>
+      <h2>What this portfolio shows</h2>
+      <p>This portfolio demonstrates reproducible data preparation, descriptive analysis and visual storytelling around a real public-policy question. I learned how to preserve raw sources, reconcile changing workbook structures, and build a common index while retaining each indicator's original meaning. It also shows how teamwork improves quality: the visitor, hotel and retail streams were reviewed across members before integration. The strongest part is the traceable path from 242 official releases to a short set of figures and a defensible conclusion. The main gap is that the project relies on descriptive comparisons with limited category detail. I would next add visitor expenditure, average length of stay and retail volume measures, and extend the time window. That would help separate price and mix effects from changes in demand. The portfolio currently reflects course projects; future updates will add more independent analyses, stronger linked exhibits and a clearer case-study narrative.</p>
+    </section>
+  </main>
+
+  <footer>
+    <span>Zhou Zhifan · MC651611</span>
+    <span>University of Macau · CISC7204</span>
+  </footer>
+</body>
+</html>

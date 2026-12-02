@@ -1,10 +1,8 @@
 # Zhou Zhifan - CISC7204 Data Science Portfolio
 
+Live portfolio: https://whisper374.github.io/cisc7204-data-science-portfolio/
+
 This public repository contains my CISC7204 data science portfolio and the Macao Pulse semester project.
-
-## Portfolio website
-
-The website will be published from the repository root with GitHub Pages.
 
 ## Featured project
 
